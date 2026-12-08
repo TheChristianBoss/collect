@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "verified": "2026-12-07",
+  "sources": [
+    {
+      "id": "mutopia",
+      "repo": "MutopiaProject/MutopiaProject",
+      "url": "https://github.com/MutopiaProject/MutopiaProject",
+      "formats": "LilyPond; MIDI where available",
+      "rights": "Per-score public domain / Creative Commons; inspect score headers",
+      "status": "review"
+    },
+    {
+      "id": "giantmidi",
+      "repo": "bytedance/GiantMIDI-Piano",
+      "url": "https://github.com/bytedance/GiantMIDI-Piano",
+      "formats": "MIDI previews and metadata",
+      "rights": "CC BY 4.0 stated; full dataset requires upstream disclaimer",
+      "status": "external"
+    },
+    {
+      "id": "asap",
+      "repo": "fosfrancesco/asap-dataset",
+      "url": "https://github.com/fosfrancesco/asap-dataset",
+      "formats": "MIDI; MusicXML; annotations",
+      "rights": "CC BY-NC-SA 4.0",
+      "status": "noncommercial"
+    },
+    {
+      "id": "open-scores",
+      "repo": "madrisan/open-scores",
+      "url": "https://github.com/madrisan/open-scores",
+      "formats": "LilyPond",
+      "rights": "Score-specific rights not verified",
+      "status": "review"
+    },
+    {
+      "id": "classical-piano-midi",
+      "repo": "cheriell/ClassicalPianoMIDI-dataset",
+      "url": "https://github.com/cheriell/ClassicalPianoMIDI-dataset",
+      "formats": "MIDI",
+      "rights": "Review upstream COPYRIGHT and original source terms",
+      "status": "review"
+    },
+    {
+      "id": "acpas",
+      "repo": "cheriell/ACPAS-dataset",
+      "url": "https://github.com/cheriell/ACPAS-dataset",
+      "formats": "MIDI; aligned score and performance annotations",
+      "rights": "Mixed upstream sources; review each source",
+      "status": "review"
+    },
+    {
+      "id": "falling-notes",
+      "repo": "christianpasinrey/falling-notes",
+      "url": "https://github.com/christianpasinrey/falling-notes",
+      "formats": "Playback engine; MIDI library",
+      "rights": "MIT code; individual Mutopia score licenses; CC BY piano samples",
+      "status": "review"
+    },
+    {
+      "id": "piano-sheets",
+      "repo": "jkleinne/PianoSheets",
+      "url": "https://github.com/jkleinne/PianoSheets",
+      "formats": "Sheet music",
+      "rights": "Mixed modern and classical works; redistribution not established",
+      "status": "reference-only"
+    },
+    {
+      "id": "pdmx",
+      "repo": "pnlong/PDMX",
+      "url": "https://github.com/pnlong/PDMX",
+      "formats": "MusicXML dataset tooling",
+      "rights": "MIT code; reported score license discrepancies; external dataset",
+      "status": "external"
+    },
+    {
+      "id": "openscore-lieder",
+      "repo": "OpenScore/Lieder",
+      "url": "https://github.com/OpenScore/Lieder",
+      "formats": "Voice and piano scores",
+      "rights": "CC0 score collection; credit requested",
+      "status": "candidate"
+    },
+    {
+      "id": "musetrainer",
+      "repo": "musetrainer/library",
+      "url": "https://github.com/musetrainer/library",
+      "formats": "MusicXML",
+      "rights": "Described as public domain; verify individual items",
+      "status": "review"
+    },
+    {
+      "id": "songline",
+      "repo": "mbhewitt/songline",
+      "url": "https://github.com/mbhewitt/songline",
+      "formats": "Text song data; playback engine",
+      "rights": "MIT code; bundled songs described as public domain",
+      "status": "review"
+    },
+    {
+      "id": "midi-piano",
+      "repo": "KyleSerbov/midi-piano",
+      "url": "https://github.com/KyleSerbov/midi-piano",
+      "formats": "MIDI playback engine",
+      "rights": "Code and individual MIDI rights not verified",
+      "status": "review"
+    }
+  ]
+}
